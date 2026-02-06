@@ -1,1 +1,3 @@
-# kowalski-py
+# kowalski
+
+Used in testing.
